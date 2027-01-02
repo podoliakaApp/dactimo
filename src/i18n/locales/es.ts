@@ -180,7 +180,7 @@ const es: Dict = {
     skip: 'Omitir',
   },
   credits: {
-    body: 'Modelo 3D de mano creado con Meshy AI (CC BY 4.0). Detección de manos: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
+    body: 'Detección de manos: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
   },
   camPermission: 'Dactimo usa la cámara para comprobar que haces bien el ejercicio. El vídeo se procesa en el dispositivo y nunca se guarda.',
 };

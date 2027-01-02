@@ -95,7 +95,7 @@ https://podoliakaapp.github.io/dactimo/ — веб-версия для пров�
 
 ## Лицензии ресурсов
 
-3D-модели рук, мужская и женская, созданы в Meshy AI (указано в «Благодарностях» как CC BY 4.0) и лежат в `public/hands/male` и `public/hands/female`. Если перевести обе модели в Private на платном тарифе Meshy, указание авторства можно убрать. MediaPipe — Apache 2.0. three.js — MIT.
+3D-модели рук, мужская и женская, закрытые, указывать авторство не нужно. Они лежат в `public/hands/male` и `public/hands/female`. MediaPipe — Apache 2.0. three.js — MIT.
 
 ## Pro во время тестирования
 

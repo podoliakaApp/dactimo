@@ -178,7 +178,7 @@ const en = {
     skip: 'Skip',
   },
   credits: {
-    body: '3D hand model generated with Meshy AI (CC BY 4.0). Hand tracking: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
+    body: 'Hand tracking: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
   },
   camPermission: 'Dactimo uses the camera to check that you do the exercise correctly. Video is processed on the device and never saved.',
 };

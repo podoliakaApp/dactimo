@@ -180,7 +180,7 @@ const de: Dict = {
     skip: 'Überspringen',
   },
   credits: {
-    body: '3D-Handmodell erstellt mit Meshy AI (CC BY 4.0). Handerkennung: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
+    body: 'Handerkennung: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
   },
   camPermission: 'Dactimo nutzt die Kamera, um zu prüfen, ob du die Übung richtig machst. Das Video wird auf dem Gerät verarbeitet und nie gespeichert.',
 };

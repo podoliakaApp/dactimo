@@ -180,7 +180,7 @@ const uk: Dict = {
     skip: 'Пропустити',
   },
   credits: {
-    body: '3D-модель руки створено в Meshy AI (CC BY 4.0). Розпізнавання рук: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
+    body: 'Розпізнавання рук: Google MediaPipe (Apache 2.0). 3D: three.js (MIT).',
   },
   camPermission: 'Dactimo використовує камеру, щоб перевірити, чи правильно ви виконуєте вправу. Відео обробляється на пристрої й не зберігається.',
 };
